@@ -1,0 +1,6 @@
+framework module MPPAlipayPlusClientAdaptor {
+  umbrella header "MPPAlipayPlusClientAdaptor.h"
+  export *
+
+  module * { export * }
+}

@@ -1,0 +1,325 @@
+2026-11-01 00:59:55 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h5m50s328ms).
+2026-11-01 01:28:31 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=28m35s548ms).
+2026-11-01 01:45:51 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m19s534ms).
+2026-11-01 02:08:03 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=22m12s443ms).
+2026-11-01 02:26:06 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=18m3s6ms).
+2026-11-01 04:02:35 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h36m29s417ms).
+2026-11-01 05:24:35 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h21m59s965ms).
+2026-11-01 06:33:18 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h8m13s21ms).
+2026-11-01 06:55:09 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=21m50s382ms).
+2026-11-01 07:11:33 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m24s73ms).
+2026-11-01 07:26:00 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=14m26s720ms).
+2026-11-01 07:26:08 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 01/11/2026 07:26:08 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-11-01T07:26:08+08:00, markuid: 0A, loadmode: 4]
+2026-11-01 07:26:09 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-11-01 08:12:12 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=46m12s75ms).
+2026-11-01 08:26:45 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=14m3s250ms).
+2026-11-01 09:27:43 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27s251ms).
+2026-11-01 10:20:56 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=52m43s578ms).
+2026-11-01 10:28:59 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m33s46ms).
+2026-11-01 11:18:26 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m26s590ms).
+2026-11-01 11:29:58 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m31s744ms).
+2026-11-01 12:03:44 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m46s838ms).
+2026-11-01 12:30:55 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=27m10s566ms).
+2026-11-01 12:39:04 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m9s460ms).
+2026-11-01 13:31:35 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=52m960ms).
+2026-11-01 13:44:55 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m49s853ms).
+2026-11-01 14:32:36 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=47m10s649ms).
+2026-11-01 14:32:44 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 01/11/2026 14:32:44 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-11-01T14:32:44+08:00, markuid: 0A, loadmode: 4]
+2026-11-01 14:32:58 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.24.194, open-sea.alipayplus.com/47.235.21.45, open-sea.alipayplus.com/47.235.24.195, open-sea.alipayplus.com/47.235.21.35] failed: Read timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:288)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:314)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:484)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:478)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1510)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1425)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.createLayeredSocket(SSLConnectionSocketFactory.java:436)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:384)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-11-01 14:49:17 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m10s919ms).
+2026-11-01 15:07:12 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m55s340ms).
+2026-11-01 15:33:41 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=26m28s885ms).
+2026-11-01 15:34:04 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 01/11/2026 15:34:04 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-11-01T15:34:04+08:00, markuid: 0A, loadmode: 4]
+2026-11-01 15:34:16 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.24.195, open-sea.alipayplus.com/47.235.21.35, open-sea.alipayplus.com/47.235.24.194, open-sea.alipayplus.com/47.235.21.45] failed: Read timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:288)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:314)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:484)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:478)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1510)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1425)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.createLayeredSocket(SSLConnectionSocketFactory.java:436)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:384)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-11-01 16:34:38 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h26s991ms).
+2026-11-01 17:35:35 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27s219ms).
+2026-11-01 17:36:10 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 01/11/2026 17:36:10 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-11-01T17:36:10+08:00, markuid: 0A, loadmode: 4]
+2026-11-01 17:51:51 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.21.35, open-sea.alipayplus.com/47.235.24.194, open-sea.alipayplus.com/47.235.24.195, open-sea.alipayplus.com/47.235.21.45] failed: Read timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:288)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:314)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:484)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:478)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1510)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1425)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.createLayeredSocket(SSLConnectionSocketFactory.java:436)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:384)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-11-01 17:52:03 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m58s3ms).
+2026-11-01 18:08:08 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m4s915ms).
+2026-11-01 18:34:03 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=25m54s996ms).
+2026-11-01 18:36:39 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m36s28ms).
+2026-11-01 18:36:56 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 01/11/2026 18:36:56 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-11-01T18:36:56+08:00, markuid: 0A, loadmode: 4]
+2026-11-01 18:37:09 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.24.195, open-sea.alipayplus.com/47.235.21.45, open-sea.alipayplus.com/47.235.21.35, open-sea.alipayplus.com/47.235.24.194] failed: Read timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:288)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:314)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:484)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:478)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1510)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1425)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.createLayeredSocket(SSLConnectionSocketFactory.java:436)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:384)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-11-01 19:37:37 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27s212ms).
+2026-11-01 20:26:57 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48m50s314ms).
+2026-11-01 20:39:03 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 01/11/2026 20:39:03 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-11-01T20:39:03+08:00, markuid: 0A, loadmode: 4]
+2026-11-01 20:39:04 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m6s743ms).
+2026-11-01 20:39:16 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.24.194, open-sea.alipayplus.com/47.235.24.195, open-sea.alipayplus.com/47.235.21.45, open-sea.alipayplus.com/47.235.21.35] failed: Read timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:288)
+	at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:314)
+	at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:355)
+	at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:808)
+	at java.base/java.net.Socket$SocketInputStream.read(Socket.java:966)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:484)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:478)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1510)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1425)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.createLayeredSocket(SSLConnectionSocketFactory.java:436)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:384)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-11-01 21:28:03 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48m59s396ms).
+2026-11-01 21:40:01 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m57s751ms).
+2026-11-01 21:56:52 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m51s23ms).
+2026-11-01 22:13:19 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 01/11/2026 22:13:19 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-11-01T22:13:19+08:00, markuid: 0A, loadmode: 4]
+2026-11-01 22:18:02 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.net.SocketException: Network is unreachable
+	at java.base/sun.nio.ch.Net.connect0(Native Method)
+	at java.base/sun.nio.ch.Net.connect(Net.java:579)
+	at java.base/sun.nio.ch.Net.connect(Net.java:568)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:593)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:368)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+2026-11-01 22:18:16 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=20m53s993ms).
+2026-11-01 22:40:01 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=21m15s40ms).
+2026-11-01 23:13:20 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=33m19s384ms).
+2026-11-01 23:30:28 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 01/11/2026 23:30:28 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-11-01T23:30:28+08:00, markuid: 0A, loadmode: 4]
+2026-11-01 23:30:28 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-11-01 23:30:42 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m21s623ms).
+2026-11-01 23:40:47 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m5s105ms).

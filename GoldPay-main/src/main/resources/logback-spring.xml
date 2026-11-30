@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Console + rolling file logging for the demo.
+
+    Flow logs live in the application code at INFO (one line per step, with
+    request/response bodies for the payment + auth-code endpoints). Framework
+    SQL/HTTP noise stays at WARN so it does not drown the flow. The old
+    DATABASE appender wrote every log line back into H2 and printed an extra
+    "Logging event:" line for each entry; it is intentionally not attached
+    anymore (the class is kept for reference).
+
+    The file lands in ./logs/goldpay.log relative to the process working
+    directory. Override it with -DLOG_DIR=/some/path (or LOG_DIR=... in the
+    environment) when the app is started from another directory.
+
+    Rotation is weekly: the active file is goldpay.log and each finished week
+    is kept as goldpay.YYYY-WW.N.log (N increments when a 20 MB cap is hit).
+    The portal's Logs view lists the active file plus previous weeks.
+-->
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+    <include resource="org/springframework/boot/logging/logback/console-appender.xml"/>
+
+    <property name="LOG_DIR" value="${LOG_DIR:-logs}"/>
+
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>${LOG_DIR}/goldpay.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>${LOG_DIR}/goldpay.%d{yyyy-ww}.%i.log</fileNamePattern>
+            <maxFileSize>20MB</maxFileSize>
+            <maxHistory>12</maxHistory>
+            <totalSizeCap>200MB</totalSizeCap>
+        </rollingPolicy>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
+        <appender-ref ref="FILE"/>
+    </root>
+
+    <!-- Application flow: INFO. Set to DEBUG when you need raw SQL/query detail. -->
+    <logger name="com.wallet.goldpay" level="INFO"/>
+
+    <!-- Framework noise -->
+    <logger name="org.springframework.web" level="INFO"/>
+    <logger name="org.springframework.security" level="INFO"/>
+    <logger name="org.hibernate.SQL" level="WARN"/>
+    <logger name="org.hibernate.type.descriptor.sql" level="WARN"/>
+    <logger name="org.apache.http" level="WARN"/>
+</configuration>

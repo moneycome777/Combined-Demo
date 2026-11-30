@@ -1,0 +1,477 @@
+2026-10-29 00:03:50 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 00:03:50 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T00:03:50+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 00:03:53 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 00:13:53 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 00:13:53 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T00:13:53+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 00:13:55 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 00:23:55 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 00:23:55 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T00:23:55+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 00:23:57 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 00:33:57 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 00:33:57 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T00:33:57+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 00:33:59 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 00:43:59 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 00:43:59 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T00:43:59+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 00:44:01 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 00:54:01 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 00:54:01 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T00:54:01+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 00:54:03 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 01:04:03 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 01:04:03 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T01:04:03+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 01:04:05 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 01:14:06 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 01:14:05 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T01:14:05+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 01:14:12 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 01:24:12 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 01:24:12 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T01:24:12+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 01:24:14 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 01:34:14 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 01:34:14 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T01:34:14+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 01:34:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 01:44:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 01:44:16 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T01:44:16+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 01:44:18 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 01:54:18 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 01:54:18 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T01:54:18+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 01:54:20 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 02:04:20 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 02:04:20 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T02:04:20+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 02:04:22 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 02:14:22 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 02:14:22 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T02:14:22+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 02:14:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 02:24:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 02:24:25 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T02:24:25+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 02:24:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 02:34:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 02:34:26 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T02:34:26+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 02:34:28 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 02:44:28 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 02:44:28 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T02:44:28+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 02:44:30 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 02:54:30 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 02:54:30 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T02:54:30+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 02:54:32 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 03:04:32 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 03:04:32 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T03:04:32+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 03:04:34 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 03:14:34 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 03:14:34 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T03:14:34+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 03:14:36 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 03:32:22 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m27s905ms).
+2026-10-29 03:38:20 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m28s726ms).
+2026-10-29 03:54:19 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m28s424ms).
+2026-10-29 03:56:31 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 03:56:31 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T03:56:31+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 03:56:43 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.21.45, open-sea.alipayplus.com/47.235.21.35, open-sea.alipayplus.com/47.235.24.194, open-sea.alipayplus.com/47.235.24.195] failed: Connect timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:551)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:368)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-10-29 03:58:43 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 03:58:43 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T03:58:43+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 03:59:38 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.24.194, open-sea.alipayplus.com/47.235.21.45, open-sea.alipayplus.com/47.235.24.195, open-sea.alipayplus.com/47.235.21.35] failed: Connect timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:551)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:368)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-10-29 04:05:15 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m12s173ms).
+2026-10-29 04:21:13 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m28s58ms).
+2026-10-29 04:21:18 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 04:21:18 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T04:21:18+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 04:21:21 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 04:37:47 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m33s920ms).
+2026-10-29 04:55:32 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m44s472ms).
+2026-10-29 05:11:00 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m28s591ms).
+2026-10-29 05:21:26 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9m55s193ms).
+2026-10-29 05:27:04 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 05:27:04 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T05:27:04+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 05:27:06 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 05:31:21 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m55s676ms).
+2026-10-29 05:36:25 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m3s739ms).
+2026-10-29 05:41:26 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m30s915ms).
+2026-10-29 05:47:07 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 05:47:07 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T05:47:07+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 05:47:10 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 05:57:10 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 05:57:10 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T05:57:10+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 05:57:13 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 06:07:13 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 06:07:13 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T06:07:13+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 06:07:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 06:17:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 06:17:16 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T06:17:16+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 06:17:19 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 06:27:19 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 06:27:19 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T06:27:19+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 06:27:22 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 06:37:22 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 06:37:22 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T06:37:22+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 06:37:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 07:02:34 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m37s47ms).
+2026-10-29 07:03:32 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:03:32 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:03:32+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:04:02 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.net.UnknownHostException: open-sea.alipayplus.com: nodename nor servname provided, or not known
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:934)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:852)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1385)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1306)
+	at org.apache.http.impl.conn.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:45)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:112)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+2026-10-29 07:06:02 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:06:02 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:06:02+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:06:28 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.21.45, open-sea.alipayplus.com/47.235.21.35, open-sea.alipayplus.com/47.235.24.194, open-sea.alipayplus.com/47.235.24.195] failed: Connect timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:551)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:368)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-10-29 07:08:28 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:08:28 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:08:28+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:08:41 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: org.apache.http.conn.ConnectTimeoutException: Connect to open-sea.alipayplus.com:443 [open-sea.alipayplus.com/47.235.21.45, open-sea.alipayplus.com/47.235.24.194, open-sea.alipayplus.com/47.235.21.35, open-sea.alipayplus.com/47.235.24.195] failed: Connect timed out
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:151)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+Caused by: java.net.SocketTimeoutException: Connect timed out
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:551)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:633)
+	at org.apache.http.conn.ssl.SSLConnectionSocketFactory.connectSocket(SSLConnectionSocketFactory.java:368)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:142)
+	... 23 common frames omitted
+2026-10-29 07:10:41 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:10:41 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:10:41+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:11:11 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.net.UnknownHostException: open-sea.alipayplus.com: nodename nor servname provided, or not known
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:934)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:852)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1385)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1306)
+	at org.apache.http.impl.conn.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:45)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:112)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+2026-10-29 07:13:11 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:13:11 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:13:11+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:13:14 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 07:23:14 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:23:14 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:23:14+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:23:17 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 07:33:17 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:33:17 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:33:17+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:33:20 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 07:43:20 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:43:20 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:43:20+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:43:23 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 07:53:23 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 07:53:23 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T07:53:23+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 07:53:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 08:03:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 08:03:26 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T08:03:26+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 08:03:29 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 08:18:09 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m33s966ms).
+2026-10-29 08:26:33 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 08:26:33 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T08:26:33+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 08:26:36 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 08:36:36 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 08:36:36 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T08:36:36+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 08:36:39 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 08:46:39 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 08:46:39 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T08:46:39+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 08:46:42 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 08:56:42 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 08:56:42 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T08:56:42+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 08:56:45 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 09:06:45 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 09:06:45 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T09:06:45+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 09:06:48 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 09:16:48 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 09:16:48 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T09:16:48+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 09:16:51 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 09:26:51 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 09:26:51 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T09:26:51+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 09:26:54 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 09:34:17 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m7s391ms).
+2026-10-29 09:39:31 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m43s415ms).
+2026-10-29 09:41:34 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m2s947ms).
+2026-10-29 09:43:18 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 09:43:18 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T09:43:18+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 09:43:22 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 09:53:22 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 09:53:22 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T09:53:22+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 09:53:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 10:03:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 10:03:26 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T10:03:26+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 10:03:30 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 10:13:30 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 10:13:30 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T10:13:30+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 10:13:34 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 10:24:13 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m37s139ms).
+2026-10-29 10:27:41 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 10:27:41 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T10:27:41+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 10:27:44 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 10:37:44 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 10:37:44 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T10:37:44+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 10:37:48 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 10:47:48 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 10:47:48 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T10:47:48+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 10:47:52 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 10:57:52 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 10:57:52 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T10:57:52+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 10:57:55 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 11:07:55 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 11:07:55 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T11:07:55+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 11:07:58 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 11:17:58 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 11:17:58 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T11:17:58+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 11:18:02 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 11:28:02 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 11:28:02 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T11:28:02+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 11:28:06 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 11:38:06 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 11:38:06 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T11:38:06+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 11:38:12 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 12:29:45 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=45m31s562ms).
+2026-10-29 12:38:39 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m24s242ms).
+2026-10-29 12:40:25 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m15s333ms).
+2026-10-29 13:16:51 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=36m25s855ms).
+2026-10-29 13:17:20 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Retrograde clock change detected (housekeeper delta=29s736ms), soft-evicting connections from pool.
+2026-10-29 13:18:09 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 13:18:09 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T13:18:09+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 13:18:10 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 13:18:10 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=50s167ms).
+2026-10-29 13:28:10 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 13:28:10 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T13:28:10+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 13:28:10 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 13:38:10 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 13:38:10 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T13:38:10+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 13:38:11 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 13:48:11 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 13:48:11 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T13:48:11+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 13:48:11 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 13:58:11 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 13:58:11 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T13:58:11+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 13:58:11 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 14:08:11 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 14:08:11 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T14:08:11+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 14:08:12 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 14:18:12 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 14:18:12 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T14:18:12+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 14:18:13 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 14:28:13 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 14:28:13 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T14:28:13+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 14:28:13 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 14:38:13 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 14:38:13 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T14:38:13+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 14:38:14 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 14:48:14 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 14:48:14 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T14:48:14+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 14:48:14 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 14:58:14 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 14:58:14 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T14:58:14+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 14:58:15 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 15:08:15 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 15:08:15 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T15:08:15+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 15:08:15 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 15:18:15 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 15:18:15 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T15:18:15+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 15:18:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 15:28:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 15:28:16 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T15:28:16+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 15:28:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 15:38:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 15:38:16 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T15:38:16+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 15:38:17 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 15:48:16 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 15:48:16 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T15:48:16+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 15:48:17 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 15:58:17 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 15:58:17 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T15:58:17+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 15:58:17 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 16:08:17 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 16:08:17 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T16:08:17+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 16:08:18 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 16:18:18 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 16:18:18 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T16:18:18+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 16:18:19 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 16:28:19 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 16:28:19 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T16:28:19+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 16:28:20 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 16:38:20 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 16:38:20 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T16:38:20+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 16:38:21 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 16:48:24 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 16:48:24 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T16:48:24+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 16:48:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 16:58:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 16:58:25 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T16:58:25+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 16:58:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 17:08:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 17:08:25 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T17:08:25+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 17:08:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 17:18:25 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 17:18:25 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T17:18:25+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 17:18:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 17:28:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 17:28:26 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T17:28:26+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 17:28:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 17:38:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 17:38:26 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T17:38:26+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 17:38:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 17:48:26 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 17:48:26 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T17:48:26+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 17:48:27 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 17:58:27 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 17:58:27 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T17:58:27+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 17:58:27 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 18:08:27 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 18:08:27 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T18:08:27+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 18:08:27 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 18:10:42 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m45s138ms).
+2026-10-29 18:19:43 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 18:19:43 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T18:19:43+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 18:19:43 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 18:29:43 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 18:29:43 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T18:29:43+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 18:29:43 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 18:39:43 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 18:39:43 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T18:39:43+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 18:39:44 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 18:47:35 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m22s158ms).
+2026-10-29 18:56:29 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m51s433ms).
+2026-10-29 19:08:10 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m10s826ms).
+2026-10-29 19:23:39 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m28s247ms).
+2026-10-29 19:23:39 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 19:23:39 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T19:23:39+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 19:23:39 [ac-route-sdk-schedule-1] ERROR CODE-SCHEDULER-SERVICE - [AC_SDK][SCHEDULER_THREAD_INTERRUPTED] reason: ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+ac.framework.exception.MobileBizException: [AC_SDK][REMOTE_CONFIG_DOWNLOAD_FAILED][file path: https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules]
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:152)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.readCodeRuleFromRemote(DefaultCodeRuleSpi.java:98)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchRemoteRouteConfigFromSpi(RemoteConfigUpdateHandler.java:120)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.fetchApsCodeRules(RemoteConfigUpdateHandler.java:91)
+	at sdk.code.service.handler.RemoteConfigUpdateHandler.update(RemoteConfigUpdateHandler.java:58)
+	at sdk.code.service.processor.CodeIdentificationInitProcessor$1.run(CodeIdentificationInitProcessor.java:96)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.tryRunTask(ScheduleManagerImpl.java:114)
+	at sdk.code.service.manager.impl.ScheduleManagerImpl.run(ScheduleManagerImpl.java:96)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.net.UnknownHostException: open-sea.alipayplus.com: nodename nor servname provided, or not known
+	at java.base/java.net.Inet6AddressImpl.lookupAllHostAddr(Native Method)
+	at java.base/java.net.InetAddress$PlatformNameService.lookupAllHostAddr(InetAddress.java:934)
+	at java.base/java.net.InetAddress.getAddressesFromNameService(InetAddress.java:1543)
+	at java.base/java.net.InetAddress$NameServiceAddresses.get(InetAddress.java:852)
+	at java.base/java.net.InetAddress.getAllByName0(InetAddress.java:1533)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1385)
+	at java.base/java.net.InetAddress.getAllByName(InetAddress.java:1306)
+	at org.apache.http.impl.conn.SystemDefaultDnsResolver.resolve(SystemDefaultDnsResolver.java:45)
+	at org.apache.http.impl.conn.DefaultHttpClientConnectionOperator.connect(DefaultHttpClientConnectionOperator.java:112)
+	at org.apache.http.impl.conn.PoolingHttpClientConnectionManager.connect(PoolingHttpClientConnectionManager.java:376)
+	at org.apache.http.impl.execchain.MainClientExec.establishRoute(MainClientExec.java:393)
+	at org.apache.http.impl.execchain.MainClientExec.execute(MainClientExec.java:236)
+	at org.apache.http.impl.execchain.ProtocolExec.execute(ProtocolExec.java:186)
+	at org.apache.http.impl.execchain.RetryExec.execute(RetryExec.java:89)
+	at org.apache.http.impl.execchain.RedirectExec.execute(RedirectExec.java:110)
+	at org.apache.http.impl.client.InternalHttpClient.doExecute(InternalHttpClient.java:185)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:72)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:221)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:165)
+	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:140)
+	at sdk.code.utils.FileDownloadUtils.downloadFile(FileDownloadUtils.java:86)
+	at sdk.code.spi.impl.DefaultCodeRuleSpi.downloadFile(DefaultCodeRuleSpi.java:149)
+	... 10 common frames omitted
+2026-10-29 19:55:46 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=32m7s721ms).
+2026-10-29 20:12:41 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=16m55s361ms).
+2026-10-29 20:32:10 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=19m29s215ms).
+2026-10-29 21:06:37 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=34m26s623ms).
+2026-10-29 21:06:37 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] fetching code rules, time: 29/10/2026 21:06:37 request: POST https://open-sea.alipayplus.com/aps/api/v1/codes/inquiryCodeRules HTTP/1.1 headers: [client-id: SANDBOX_5YEU5A2ZUG8Z09059, signature: algorithm=RSA256, keyVersion=2, signature=testing_signature, request-time: 2026-10-29T21:06:37+08:00, markuid: 0A, loadmode: 4]
+2026-10-29 21:06:38 [ac-route-sdk-schedule-1] INFO  CODE-SCHEDULER-SERVICE - [AC_SDK][CODE_SCHEDULER] update code rules successfully
+2026-10-29 21:09:59 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m21s702ms).
+2026-10-29 21:23:25 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m26s552ms).
+2026-10-29 22:09:50 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=45m54s556ms).
+2026-10-29 23:10:47 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h27s72ms).

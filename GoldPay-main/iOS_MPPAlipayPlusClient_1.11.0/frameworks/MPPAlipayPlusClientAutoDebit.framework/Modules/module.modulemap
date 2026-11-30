@@ -1,0 +1,6 @@
+framework module MPPAlipayPlusClientAutoDebit {
+  umbrella header "MPPAlipayPlusClientAutoDebit.h"
+  export *
+
+  module * { export * }
+}

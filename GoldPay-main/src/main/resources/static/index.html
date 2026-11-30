@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoldPay · Operations portal</title>
+    <link rel="stylesheet" href="/css/portal.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23c79a2e'/><text x='50' y='68' font-size='54' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%231b1405'>G</text></svg>">
+</head>
+<body>
+
+<!-- ============================================================ login -->
+<div id="login-screen" class="login-screen">
+    <div class="login-intro">
+        <div class="login-brand">
+            <div class="brand-mark">GP</div>
+            <div>
+                <h1>GoldPay</h1>
+                <p>MPP demo · operations portal</p>
+            </div>
+        </div>
+        <div class="login-pitch">
+            <h2>One console for the whole Alipay+ payment loop.</h2>
+            <p>Drive MPP pull and push flows, issue CN QR auth codes, generate payer codes, and watch every request and response the demo backend exchanges.</p>
+            <ul class="login-bullets">
+                <li>Scan a merchant code, confirm the amount, debit the wallet.</li>
+                <li>Watch <span class="mono">/api/pay</span>, <span class="mono">applyToken</span> and A+ callbacks in the inspector.</li>
+                <li>Reproduce client issues with runtime overrides — no redeploy.</li>
+            </ul>
+        </div>
+        <div class="login-foot">Sandbox environment · personal demo · data resets on restart unless persisted</div>
+    </div>
+    <div class="login-panel">
+        <form class="login-card" id="login-form" autocomplete="on">
+            <h2>Sign in</h2>
+            <p class="sub">Use the seeded demo wallet to open the portal.</p>
+            <div id="login-error" class="login-error"></div>
+            <div class="form-grid">
+                <div class="field">
+                    <label for="login-username">Username</label>
+                    <input id="login-username" name="username" type="text" value="admin" autocomplete="username" required>
+                </div>
+                <div class="field">
+                    <label for="login-password">Password</label>
+                    <input id="login-password" name="password" type="password" value="password" autocomplete="current-password" required>
+                </div>
+                <button id="login-submit" class="btn btn-primary btn-block" type="submit">Sign in</button>
+            </div>
+            <div class="demo-hint">Seeded demo account: <code>admin</code> / <code>password</code> · customer <code>12344321</code></div>
+            <button type="button" id="skip-login" class="skip-login">Continue without signing in</button>
+        </form>
+    </div>
+</div>
+
+<!-- ============================================================= shell -->
+<div id="app" class="app hidden">
+    <aside class="sidebar">
+        <div class="side-brand">
+            <div class="brand-mark">GP</div>
+            <div>
+                <h1>GoldPay</h1>
+                <p>Ops portal</p>
+            </div>
+        </div>
+
+        <div class="nav-group">
+            <div class="nav-label">Monitor</div>
+            <a class="nav-link" href="#/overview" data-view="overview"><span class="dot"></span>Overview</a>
+            <a class="nav-link" href="#/transactions" data-view="transactions"><span class="dot"></span>Transactions</a>
+            <a class="nav-link" href="#/inspector" data-view="inspector"><span class="dot"></span>API inspector</a>
+            <a class="nav-link" href="#/logs" data-view="logs"><span class="dot"></span>Logs</a>
+        </div>
+
+        <div class="nav-group">
+            <div class="nav-label">Payment flows</div>
+            <a class="nav-link" href="#/scan" data-view="scan"><span class="dot"></span>Scan &amp; pay</a>
+            <a class="nav-link" href="#/codes" data-view="codes"><span class="dot"></span>Payer codes</a>
+            <a class="nav-link" href="#/cnqr" data-view="cnqr"><span class="dot"></span>CN QR auth</a>
+            <a class="nav-link" href="#/payments" data-view="payments"><span class="dot"></span>MPP lab</a>
+        </div>
+
+        <div class="nav-group">
+            <div class="nav-label">Environment</div>
+            <a class="nav-link" href="#/settings" data-view="settings"><span class="dot"></span>Scenario settings</a>
+            <a class="nav-link" href="#/docs" data-view="docs"><span class="dot"></span>Integration notes</a>
+        </div>
+
+        <div class="side-foot">
+            <div>Client ID<br><strong id="side-client">—</strong></div>
+            <div>Alipay+ host<br><strong id="side-api">—</strong></div>
+            <div>Mode<br><strong id="side-mode">—</strong></div>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div>
+                <h1 id="page-title">Overview</h1>
+                <p class="sub" id="page-sub">What the demo backend currently holds.</p>
+            </div>
+            <div class="topbar-actions">
+                <label class="chip" title="Active customer id used to prefill forms" style="gap:6px">
+                    Customer
+                    <select id="active-customer" style="width:158px;max-width:46vw;padding:2px 4px;border:0;background:transparent;font-family:var(--mono);font-size:11.5px"></select>
+                </label>
+                <span id="server-chip" class="chip">connecting</span>
+                <button class="btn btn-sm" id="refresh-btn" type="button">Refresh</button>
+                <button class="btn btn-sm btn-ghost" id="logout-btn" type="button">Sign out</button>
+            </div>
+        </header>
+
+        <!-- ================================================== overview -->
+        <section class="view" data-view-panel="overview">
+            <div class="grid cols-5">
+                <div class="stat">
+                    <div class="label">Transactions</div>
+                    <div class="value" id="stat-transactions">—</div>
+                    <div class="meta">stored in H2</div>
+                </div>
+                <div class="stat">
+                    <div class="label">Wallet users</div>
+                    <div class="value" id="stat-users">—</div>
+                    <div class="meta">seeded accounts</div>
+                </div>
+                <div class="stat">
+                    <div class="label">Auth codes</div>
+                    <div class="value" id="stat-codes">—</div>
+                    <div class="meta">recent, in memory</div>
+                </div>
+                <div class="stat">
+                    <div class="label">Token pairs</div>
+                    <div class="value" id="stat-tokens">—</div>
+                    <div class="meta">access + refresh</div>
+                </div>
+                <div class="stat">
+                    <div class="label">Captured calls</div>
+                    <div class="value" id="stat-traffic">—</div>
+                    <div class="meta">inspector ring buffer</div>
+                </div>
+            </div>
+
+            <div class="grid cols-2 mt-2">
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Environment</h2>
+                            <p>Values this process is actually using.</p>
+                        </div>
+                    </div>
+                    <dl class="kv">
+                        <dt>Client ID</dt><dd id="ov-client">—</dd>
+                        <dt>Alipay+ host</dt><dd id="ov-api">—</dd>
+                        <dt>Configured mode</dt><dd id="ov-mode">—</dd>
+                        <dt>Settings file</dt><dd id="ov-settings-file">—</dd>
+                        <dt>Server time</dt><dd id="ov-server-time">—</dd>
+                    </dl>
+                    <div class="notice info mt-2">
+                        <strong>Mode reroutes <span class="mono">process-qr</span>.</strong> PULL identifies the code with the client SDK and opens the Alipay+ amount page; PUSH calls <span class="mono">userInitiatedPay</span> and then shows GoldPay's own amount page before sending <span class="mono">pushPayment</span>.
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Scenario overrides</h2>
+                            <p>What the next payment will do.</p>
+                        </div>
+                        <a class="btn btn-sm" href="#/settings">Edit</a>
+                    </div>
+                    <div id="ov-scenario" class="muted">Loading…</div>
+                </div>
+            </div>
+
+            <div class="grid cols-2 mt-2">
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Accounts</h2>
+                            <p>Wallet balances available to the demo flows.</p>
+                        </div>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Customer</th><th>Username</th><th class="num">Balance</th><th>Active</th></tr></thead>
+                            <tbody id="ov-users-body"><tr><td colspan="4" class="empty">Loading…</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Latest transactions</h2>
+                            <p>Newest rows from the demo ledger.</p>
+                        </div>
+                        <a class="btn btn-sm" href="#/transactions">All</a>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Request</th><th>Status</th><th>Order</th><th>Customer</th></tr></thead>
+                            <tbody id="ov-latest-body"><tr><td colspan="4" class="empty">Loading…</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-2">
+                <div class="card-head">
+                    <div>
+                        <h2>Quick actions</h2>
+                        <p>Jump straight into a flow.</p>
+                    </div>
+                </div>
+                <div class="grid cols-3">
+                    <a class="link-list" href="#/scan" style="text-decoration:none">
+                        <div style="display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px">
+                            <div><strong>Scan merchant code</strong><div class="tiny muted">process-qr → confirm → debit</div></div>
+                            <span class="arrow">→</span>
+                        </div>
+                    </a>
+                    <a class="link-list" href="#/cnqr" style="text-decoration:none">
+                        <div style="display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px">
+                            <div><strong>Test CN QR auth</strong><div class="tiny muted">issue 28177813… → applyToken</div></div>
+                            <span class="arrow">→</span>
+                        </div>
+                    </a>
+                    <a class="link-list" href="#/inspector" style="text-decoration:none">
+                        <div style="display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid var(--line);border-radius:10px">
+                            <div><strong>Watch API traffic</strong><div class="tiny muted">request / response bodies</div></div>
+                            <span class="arrow">→</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================== scan -->
+        <section class="view hidden" data-view-panel="scan">
+            <div class="split">
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Scan merchant code</h2>
+                            <p>Uses the browser camera, or paste the code manually.</p>
+                        </div>
+                        <div class="row">
+                            <button class="btn btn-sm btn-primary" id="scan-start" type="button">Start camera</button>
+                            <button class="btn btn-sm" id="scan-stop" type="button" disabled>Stop</button>
+                        </div>
+                    </div>
+                    <div class="scanner-box" id="scanner-box">
+                        <div class="scanner-idle" id="scan-idle">
+                            <strong>Camera is off</strong>
+                            Start the camera, or paste a code on the right.
+                        </div>
+                        <div id="scan-reader" class="hidden"></div>
+                    </div>
+                    <div class="notice mt-2">
+                        The scanner sends <span class="mono">codeValue</span> to <span class="mono">POST /api/payments/process-qr</span> exactly like the iOS app. Static CN codes are identified by the server SDK, so a real Alipay+ sandbox code is the most useful input.
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Manual input</h2>
+                            <p>Any string the server SDK can identify.</p>
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="scan-code">codeValue</label>
+                            <textarea id="scan-code" class="tall" placeholder="Paste the merchant QR payload, or a static code such as 28177813…"></textarea>
+                            <div class="hint">CN QR codes usually start with <span class="mono">28177813</span>; other regions use their own prefixes.</div>
+                        </div>
+                        <div class="field">
+                            <label for="scan-customer">customerId</label>
+                            <input id="scan-customer" data-customer type="text" placeholder="12344321">
+                        </div>
+                        <button class="btn btn-accent" id="scan-process" type="button">Process code</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-2 hidden" id="scan-output">
+                <div class="card-head">
+                    <div>
+                        <h2>Process result</h2>
+                        <p id="scan-output-sub">Response from /api/payments/process-qr.</p>
+                    </div>
+                    <span id="scan-status-pill" class="pill">—</span>
+                </div>
+                <div id="scan-summary" class="grid cols-3"></div>
+                <div id="scan-actions" class="row mt-2"></div>
+                <details class="mt-2">
+                    <summary class="muted tiny" style="cursor:pointer">Raw response</summary>
+                    <pre class="code-block mt-1" id="scan-raw"></pre>
+                </details>
+            </div>
+        </section>
+
+        <!-- ===================================================== codes -->
+        <section class="view hidden" data-view-panel="codes">
+            <div class="card">
+                <div class="card-head">
+                    <div>
+                        <h2>Generate payer codes</h2>
+                        <p>Calls the Alipay+ <span class="mono">getPaymentCode</span> API through the backend.</p>
+                    </div>
+                </div>
+                <div class="form-grid three">
+                    <div class="field">
+                        <label for="code-region">region</label>
+                        <input id="code-region" type="text" value="MY">
+                    </div>
+                    <div class="field">
+                        <label for="code-customer">customerId</label>
+                        <input id="code-customer" data-customer type="text" placeholder="12344321">
+                    </div>
+                    <div class="field">
+                        <label for="code-qty">codeQuantity</label>
+                        <input id="code-qty" type="text" value="3">
+                    </div>
+                    <div class="field">
+                        <label for="code-device">deviceTokenId</label>
+                        <input id="code-device" type="text" placeholder="defaults to customerId">
+                    </div>
+                    <div class="field" style="align-self:end">
+                        <button class="btn btn-accent" id="code-generate" type="button">Generate codes</button>
+                    </div>
+                </div>
+                <div class="notice mt-2">
+                    The payer shows one code at a time. The portal rotates every 30 seconds, like the original page, and polls <span class="mono">/api/payment/status/{paymentCode}</span>. The status lookup is best-effort in this demo.
+                </div>
+            </div>
+
+            <div class="card mt-2 hidden" id="codes-result">
+                <div class="card-head">
+                    <div>
+                        <h2>Active code</h2>
+                        <p id="code-index">—</p>
+                    </div>
+                    <div class="row">
+                        <span class="pill" id="code-status">waiting</span>
+                        <button class="btn btn-sm" id="code-check" type="button">Check status</button>
+                    </div>
+                </div>
+                <div class="code-panels">
+                    <div class="pay-code">
+                        <div style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-faint)">Barcode</div>
+                        <svg id="code-barcode"></svg>
+                        <div class="code-text" id="code-text"></div>
+                    </div>
+                    <div class="pay-code">
+                        <div style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-faint)">QR code</div>
+                        <div class="qr-target" id="code-qr"></div>
+                        <div class="code-text" id="code-validity"></div>
+                    </div>
+                </div>
+                <div class="row mt-2">
+                    <button class="btn btn-sm" id="code-prev" type="button">Previous</button>
+                    <button class="btn btn-sm" id="code-next" type="button">Next</button>
+                    <span class="spacer"></span>
+                    <button class="btn btn-sm btn-ghost" id="code-copy" type="button">Copy code</button>
+                </div>
+                <details class="mt-2">
+                    <summary class="muted tiny" style="cursor:pointer">Raw response</summary>
+                    <pre class="code-block mt-1" id="code-raw"></pre>
+                </details>
+            </div>
+
+            <div class="notice warn mt-2" id="codes-error" style="display:none"></div>
+        </section>
+
+        <!-- ====================================================== cnqr -->
+        <section class="view hidden" data-view-panel="cnqr">
+            <div class="split">
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>CN QR authorization</h2>
+                            <p>Client-SDK flow, steps 4–6 of the handshake.</p>
+                        </div>
+                    </div>
+
+                    <div class="steps">
+                        <div class="step">
+                            <div class="step-num"></div>
+                            <div>
+                                <h3>Issue an auth code</h3>
+                                <p>The app asks the backend for a code before handing it to the Alipay+ client SDK.</p>
+                                <div class="form-grid two">
+                                    <div class="field">
+                                        <label for="cnqr-customer">customerId</label>
+                                        <input id="cnqr-customer" data-customer type="text" placeholder="12344321">
+                                    </div>
+                                    <div class="field">
+                                        <label for="cnqr-client">authClientId</label>
+                                        <input id="cnqr-client" type="text" placeholder="optional, e.g. GoldPayDemo">
+                                    </div>
+                                    <div class="field" style="grid-column:1 / -1">
+                                        <label for="cnqr-scopes">scopes</label>
+                                        <input id="cnqr-scopes" type="text" placeholder="optional, comma separated">
+                                    </div>
+                                </div>
+                                <button class="btn btn-accent mt-2" id="cnqr-issue" type="button">Issue auth code</button>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-num"></div>
+                            <div>
+                                <h3>Exchange it with applyToken</h3>
+                                <p>Alipay+ calls this server-to-server endpoint. The portal can call it directly to prove the contract.</p>
+                                <div class="form-grid two">
+                                    <div class="field">
+                                        <label for="cnqr-grant">grantType</label>
+                                        <select id="cnqr-grant">
+                                            <option value="AUTHORIZATION_CODE">AUTHORIZATION_CODE</option>
+                                            <option value="REFRESH_TOKEN">REFRESH_TOKEN</option>
+                                        </select>
+                                    </div>
+                                    <div class="field">
+                                        <label for="cnqr-psp">pspId / acquirerId (optional)</label>
+                                        <input id="cnqr-psp" type="text" placeholder="demo-psp">
+                                    </div>
+                                    <div class="field" style="grid-column:1 / -1">
+                                        <label for="cnqr-authcode">authCode</label>
+                                        <input id="cnqr-authcode" type="text" class="mono" placeholder="28177813…">
+                                    </div>
+                                    <div class="field hidden" id="cnqr-refresh-row" style="grid-column:1 / -1">
+                                        <label for="cnqr-refresh">refreshToken</label>
+                                        <input id="cnqr-refresh" type="text" class="mono" placeholder="GPRT_…">
+                                    </div>
+                                </div>
+                                <button class="btn btn-primary mt-2" id="cnqr-exchange" type="button">Call applyToken</button>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-num"></div>
+                            <div>
+                                <h3>Inspect recent codes and tokens</h3>
+                                <p>Codes are single-use and expire after five minutes. Codes and tokens are shown in full so they can be copied for testing.</p>
+                                <div class="row">
+                                    <button class="btn btn-sm" id="cnqr-refresh-tables" type="button">Refresh</button>
+                                    <button class="btn btn-sm btn-danger" id="cnqr-clear" type="button">Clear store</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Result</h2>
+                            <p id="cnqr-result-sub">Issue a code to begin.</p>
+                        </div>
+                        <span class="pill" id="cnqr-result-pill">idle</span>
+                    </div>
+
+                    <div id="cnqr-code-out" class="hidden">
+                        <div class="field">
+                            <label>authCode</label>
+                            <div class="copy-row">
+                                <input id="cnqr-code" type="text" class="big-code" readonly>
+                                <button class="btn btn-sm copy-btn" id="cnqr-copy" type="button">Copy</button>
+                            </div>
+                            <div class="hint" id="cnqr-expiry">—</div>
+                        </div>
+                        <details class="mt-2">
+                            <summary class="muted tiny" style="cursor:pointer">Raw issue response</summary>
+                            <pre class="code-block mt-1" id="cnqr-issue-raw"></pre>
+                        </details>
+                    </div>
+
+                    <div id="cnqr-token-out" class="hidden">
+                        <dl class="kv">
+                            <dt>customerId</dt><dd id="cnqr-customer-out">—</dd>
+                            <dt>accessToken</dt><dd id="cnqr-access">—</dd>
+                            <dt>expires</dt><dd id="cnqr-access-exp">—</dd>
+                            <dt>refreshToken</dt><dd id="cnqr-refresh-token">—</dd>
+                            <dt>expires</dt><dd id="cnqr-refresh-exp">—</dd>
+                        </dl>
+                        <details class="mt-2">
+                            <summary class="muted tiny" style="cursor:pointer">Raw applyToken response</summary>
+                            <pre class="code-block mt-1" id="cnqr-token-raw"></pre>
+                        </details>
+                    </div>
+
+                    <div class="notice warn mt-2">
+                        Alipay+ cannot reach a laptop on <span class="mono">localhost</span>. Until the backend is hosted and registered, this portal is the stand-in for A+ and for the client-SDK handshake.
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid mt-2">
+                <div class="card">
+                    <div class="card-head"><div><h2>Recent auth codes</h2><p>Newest first; unused codes are still redeemable.</p></div></div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Code</th><th>Customer</th><th>Expires</th><th>Used</th></tr></thead>
+                            <tbody id="recent-codes-body"><tr><td colspan="4" class="empty">Loading…</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-head"><div><h2>Issued tokens</h2><p>Access and refresh tokens in full, so they can be copied for testing.</p></div></div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Access</th><th>Refresh</th><th>Customer</th><th>Access expiry</th><th>Revoked</th></tr></thead>
+                            <tbody id="recent-tokens-body"><tr><td colspan="5" class="empty">Loading…</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================== payments -->
+        <section class="view hidden" data-view-panel="payments">
+            <div class="notice info mb-2">
+                Builds the same body Alipay+ sends to the MPP. Submitting debits the selected wallet — use the seeded account, or arm a failure in
+                <a href="#/settings">scenario settings</a> first.
+            </div>
+            <div class="notice warn mb-2">
+                <strong>Amounts are in the smallest currency unit.</strong> Alipay+ sends <code>1590</code> for USD 15.90 (and <code>100</code> for HKD 1.00).
+                A request containing <code>15.90</code> is USD 0.159, which the wallet debits as USD 0.16 — a classic “why was I charged 0.16?” case.
+            </div>
+
+            <div class="split">
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Request builder</h2>
+                            <p>The JSON preview below is exactly what is sent.</p>
+                        </div>
+                    </div>
+                    <div class="form-grid two">
+                        <div class="field" style="grid-column:1 / -1">
+                            <label for="pay-reqid">paymentRequestId</label>
+                            <div class="row">
+                                <input id="pay-reqid" type="text" class="mono">
+                                <button class="btn btn-sm" id="pay-genid" type="button">New id</button>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="pay-reforder">referenceOrderId</label>
+                            <input id="pay-reforder" type="text" class="mono">
+                        </div>
+                        <div class="field">
+                            <label for="pay-customer">customerId</label>
+                            <input id="pay-customer" data-customer type="text" placeholder="12344321">
+                        </div>
+                        <div class="field">
+                            <label for="pay-amount">order amount <span class="tiny">(minor units)</span></label>
+                            <input id="pay-amount" type="text" value="1590">
+                        </div>
+                        <div class="field">
+                            <label for="pay-currency">currency</label>
+                            <input id="pay-currency" type="text" value="USD">
+                        </div>
+                        <div class="field">
+                            <label for="pay-payto">payTo amount <span class="tiny">(minor units)</span></label>
+                            <input id="pay-payto" type="text" value="1590">
+                        </div>
+                        <div class="field">
+                            <label for="pay-payto-currency">payTo currency</label>
+                            <input id="pay-payto-currency" type="text" value="USD">
+                        </div>
+                        <div class="field">
+                            <label for="pay-surcharge">surcharge (optional, minor units)</label>
+                            <input id="pay-surcharge" type="text" placeholder="0">
+                        </div>
+                        <div class="field">
+                            <label for="pay-surcharge-currency">surcharge currency</label>
+                            <input id="pay-surcharge-currency" type="text" placeholder="USD">
+                        </div>
+                        <div class="field" style="grid-column:1 / -1">
+                            <label for="pay-merchant">merchantName</label>
+                            <input id="pay-merchant" type="text" value="GoldPay Demo Store">
+                        </div>
+                        <div class="field">
+                            <label for="pay-mcc">merchantMCC</label>
+                            <input id="pay-mcc" type="text" value="5812">
+                        </div>
+                        <div class="field">
+                            <label for="pay-region">merchant region</label>
+                            <input id="pay-region" type="text" value="MY">
+                        </div>
+                        <div class="field">
+                            <label for="pay-method-type">paymentMethodType</label>
+                            <input id="pay-method-type" type="text" value="ALIPAY_CN">
+                        </div>
+                        <div class="field">
+                            <label for="pay-method-id">paymentMethodId</label>
+                            <input id="pay-method-id" type="text" class="mono" placeholder="device token / code">
+                        </div>
+                        <div class="field">
+                            <label for="pay-acquirer">acquirerId</label>
+                            <input id="pay-acquirer" type="text" value="GOLDPAY_DEMO_ACQ">
+                        </div>
+                        <div class="field">
+                            <label for="pay-psp">pspId</label>
+                            <input id="pay-psp" type="text" value="GOLDPAY_DEMO_PSP">
+                        </div>
+                    </div>
+                    <div class="row mt-2">
+                        <button class="btn btn-accent" id="pay-send" type="button">Send /api/pay</button>
+                        <button class="btn btn-sm" id="pay-inquiry" type="button">Inquire</button>
+                        <button class="btn btn-sm" id="pay-status" type="button">Status</button>
+                        <button class="btn btn-sm" id="pay-refund" type="button">Refund</button>
+                        <button class="btn btn-sm btn-danger" id="pay-cancel" type="button">Cancel</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Request / response</h2>
+                            <p id="pay-result-sub">Nothing sent yet.</p>
+                        </div>
+                        <span class="pill" id="pay-result-pill">idle</span>
+                    </div>
+                    <div class="field">
+                        <label>Request preview</label>
+                        <pre class="code-block light" id="pay-preview"></pre>
+                    </div>
+                    <div id="pay-result-kv" class="mt-2"></div>
+                    <details class="mt-2">
+                        <summary class="muted tiny" style="cursor:pointer">Response body</summary>
+                        <pre class="code-block mt-1" id="pay-raw">—</pre>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================== transactions -->
+        <section class="view hidden" data-view-panel="transactions">
+            <div class="card">
+                <div class="card-head">
+                    <div>
+                        <h2>Ledger</h2>
+                        <p>Read directly from the demo database.</p>
+                    </div>
+                    <span class="pill" id="tx-count">—</span>
+                </div>
+                <div class="form-grid" style="grid-template-columns:160px minmax(0,1fr) 100px auto auto">
+                    <div class="field">
+                        <label for="tx-status">status</label>
+                        <select id="tx-status">
+                            <option value="">any</option>
+                            <option>PENDING</option>
+                            <option>SUCCESS</option>
+                            <option>FAILED</option>
+                            <option>CANCELLED</option>
+                            <option>KYC_FAILED</option>
+                            <option>USER_BALANCE_NOT_ENOUGH</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="tx-reqid">paymentRequestId</label>
+                        <input id="tx-reqid" type="text" class="mono" placeholder="exact match">
+                    </div>
+                    <div class="field">
+                        <label for="tx-limit">limit</label>
+                        <input id="tx-limit" type="number" value="50" min="1" max="500">
+                    </div>
+                    <div class="field" style="align-self:end">
+                        <button class="btn btn-primary" id="tx-refresh" type="button">Load</button>
+                    </div>
+                    <div class="field" style="align-self:end">
+                        <button class="btn" id="tx-clear-filters" type="button">Clear</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-2">
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                        <tr>
+                            <th>#</th><th>Created</th><th>Request</th><th>Type</th><th>Status</th>
+                            <th>Customer</th><th>Order</th><th>PayTo</th><th>Merchant</th><th>Description</th>
+                        </tr>
+                        </thead>
+                        <tbody id="tx-body"><tr><td colspan="10" class="empty">Loading…</td></tr></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================= inspector -->
+        <section class="view hidden" data-view-panel="inspector">
+            <div class="card">
+                <div class="card-head">
+                    <div>
+                        <h2>API inspector</h2>
+                        <p>Both directions: <span class="mono">→</span> shows who called whom. Last 100 exchanges, newest first. Bodies are shown in full (up to 64,000 characters); only passwords and private keys are masked.</p>
+                    </div>
+                    <div class="row">
+                        <label class="row tiny muted" style="gap:6px"><input id="tr-auto" type="checkbox" style="width:auto" checked> auto-refresh</label>
+                        <button class="btn btn-sm" id="tr-refresh" type="button">Refresh</button>
+                        <button class="btn btn-sm btn-danger" id="tr-clear" type="button">Clear</button>
+                    </div>
+                </div>
+                <div class="row mb-2">
+                    <input id="tr-filter" type="text" placeholder="Filter by direction, path, method or status…" style="max-width:340px">
+                    <span class="pill" id="tr-count">—</span>
+                </div>
+                <div class="traffic-list" id="tr-list">
+                    <div class="empty">No traffic captured yet.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================== logs -->
+        <section class="view hidden" data-view-panel="logs">
+            <div class="card">
+                <div class="card-head">
+                    <div>
+                        <h2>Backend log</h2>
+                        <p>Weekly files in <span class="mono">logs/</span>: <span class="mono">goldpay.log</span> is the current week, earlier weeks are kept as <span class="mono">goldpay.YYYY-WW.N.log</span>. Pick a file to read its last N lines.</p>
+                    </div>
+                    <div class="row">
+                        <label class="row tiny muted" style="gap:6px"><input id="log-auto" type="checkbox" style="width:auto" checked> auto-refresh</label>
+                        <button class="btn btn-sm" id="log-refresh" type="button">Refresh</button>
+                        <button class="btn btn-sm btn-ghost" id="log-copy" type="button">Copy</button>
+                    </div>
+                </div>
+                <div class="row mb-2">
+                    <select id="log-file" style="max-width:300px" title="Log file">
+                        <option value="">goldpay.log</option>
+                    </select>
+                    <select id="log-lines" style="max-width:130px">
+                        <option value="200">200 lines</option>
+                        <option value="500" selected>500 lines</option>
+                        <option value="1000">1,000 lines</option>
+                        <option value="3000">3,000 lines</option>
+                    </select>
+                    <select id="log-level" style="max-width:140px">
+                        <option value="" selected>All levels</option>
+                        <option value="INFO">INFO</option>
+                        <option value="WARN">WARN</option>
+                        <option value="ERROR">ERROR</option>
+                    </select>
+                    <input id="log-filter" type="text" placeholder="Filter lines…" style="max-width:300px">
+                    <span class="pill" id="log-count">—</span>
+                </div>
+                <pre id="log-view" class="log-view">No log loaded yet.</pre>
+            </div>
+        </section>
+
+        <!-- ================================================== settings -->
+        <section class="view hidden" data-view-panel="settings">
+            <div class="split">
+                <div class="card">
+                    <div class="card-head">
+                        <div>
+                            <h2>Scenario overrides</h2>
+                            <p>Persisted to the local JSON file and applied on the next payment.</p>
+                        </div>
+                        <span class="pill" id="settings-state">—</span>
+                    </div>
+
+                    <div class="form-grid two">
+                        <div class="field">
+                            <label for="set-mode">mode</label>
+                            <select id="set-mode">
+                                <option value="PULL">PULL — client SDK code identification</option>
+                                <option value="PUSH">PUSH — userInitiatedPay / pushPayment</option>
+                            </select>
+                            <div class="hint">PUSH routes <span class="mono">process-qr</span> to the GoldPay amount page, then <span class="mono">pushPayment</span>.</div>
+                        </div>
+                        <div class="field">
+                            <label for="set-fail-next">fail next N payments</label>
+                            <input id="set-fail-next" type="number" min="0" value="0">
+                            <div class="hint">Consumes one per payment, then stops.</div>
+                        </div>
+
+                        <div class="field" style="grid-column:1 / -1">
+                            <label class="row" style="gap:8px;font-weight:600"><input id="set-amount-enabled" type="checkbox" style="width:auto"> Override the amount the wallet debits</label>
+                            <div class="form-grid two">
+                                <input id="set-amount-value" type="text" placeholder="15.90">
+                                <input id="set-amount-currency" type="text" placeholder="USD">
+                            </div>
+                            <div class="hint">Major units, as stored on the wallet (for example 15.90). Lets you reproduce a client-reported debit without touching code — unlike Alipay+ request amounts, this override is not in minor units.</div>
+                        </div>
+
+                        <div class="field" style="grid-column:1 / -1">
+                            <label class="row" style="gap:8px;font-weight:600"><input id="set-force-enabled" type="checkbox" style="width:auto"> Force a result for every payment</label>
+                            <div class="form-grid two">
+                                <input id="set-force-code" type="text" placeholder="USER_BALANCE_NOT_ENOUGH">
+                                <input id="set-force-message" type="text" placeholder="message returned to the client">
+                            </div>
+                            <div class="hint">Stored rows are marked FAILED with the forced code. Leave off in normal testing.</div>
+                        </div>
+
+                        <div class="field">
+                            <label class="row" style="gap:8px;font-weight:600"><input id="set-notify-enabled" type="checkbox" style="width:auto"> Send notifyPayment callback</label>
+                            <div class="hint">Push notifications to Alipay+ after a successful payment.</div>
+                        </div>
+                        <div class="field">
+                            <label for="set-notify-delay">notify delay (ms)</label>
+                            <input id="set-notify-delay" type="number" min="0" step="100" value="3000">
+                        </div>
+                    </div>
+
+                    <div class="row mt-2">
+                        <button class="btn btn-accent" id="settings-save" type="button">Save settings</button>
+                        <button class="btn" id="settings-reload" type="button">Reload from server</button>
+                    </div>
+                    <div class="notice mt-2">
+                        File: <span class="mono" id="settings-file">—</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head"><div><h2>What each knob does</h2><p>Demo-only controls; all inert by default.</p></div></div>
+                    <ul class="list-plain">
+                        <li><strong>mode</strong> reroutes <span class="mono">/api/payments/process-qr</span>. Pull identifies the code with the client SDK and opens the Alipay+ H5 amount page. Push calls <span class="mono">userInitiatedPay</span>, shows GoldPay's own amount page, then calls <span class="mono">pushPayment</span>; the result arrives through <span class="mono">notifyPushPayment</span> (or <span class="mono">inquiryPushPayment</span>).</li>
+                        <li><strong>fail next N</strong> fails the next N payments with <span class="mono">PROCESS_FAIL</span> (or the forced code) and marks the row FAILED.</li>
+                        <li><strong>amount override</strong> replaces the amount deducted from the wallet in both <span class="mono">/api/pay</span> and <span class="mono">scanQRPayment</span>; the stored order amount stays what the client sent.</li>
+                        <li><strong>forced result</strong> fails every payment while enabled — useful to prove client error handling, risky to leave on.</li>
+                        <li><strong>notify</strong> controls the asynchronous <span class="mono">notifyPayment</span> attempt after a successful payment, and its delay.</li>
+                    </ul>
+                    <div class="notice warn mt-2">
+                        These switches exist for reproducing client issues locally. When this backend is exposed to Alipay+ in production, leave them disabled.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ====================================================== docs -->
+        <section class="view hidden" data-view-panel="docs">
+            <div class="grid cols-2">
+                <div class="card">
+                    <div class="card-head"><div><h2>CN QR sequence</h2><p>Client-SDK authorization-code flow.</p></div></div>
+                    <ol class="list-plain">
+                        <li>User scans a CN merchant code in the GoldPay app.</li>
+                        <li>The app calls the Alipay+ client SDK <span class="mono">launch</span> with the scanned payload.</li>
+                        <li>The SDK calls the app's <span class="mono">getAuthCode</span> callback.</li>
+                        <li>The app calls <span class="mono">POST /api/authCode</span> and receives a 32-character code starting with <span class="mono">28177813</span>.</li>
+                        <li>The app returns the code to the SDK.</li>
+                        <li>Alipay+ calls <span class="mono">POST /aps/api/v1/authorizations/applyToken</span> and receives <span class="mono">accessToken</span>, <span class="mono">refreshToken</span> and <span class="mono">customerId</span>.</li>
+                        <li>The SDK opens the amount page; the rest matches the normal MPM flow (<span class="mono">/api/pay</span>, inquiry, notify).</li>
+                    </ol>
+                    <div class="notice mt-2">
+                        Codes are single-use, expire in five minutes, and are rejected after use. Tokens live two hours; refresh tokens live thirty days and rotate on use.
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-head"><div><h2>Endpoints</h2><p>What this demo exposes today.</p></div></div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Method</th><th>Path</th><th>Caller</th></tr></thead>
+                            <tbody>
+                            <tr><td class="mono">POST</td><td class="mono">/api/login</td><td>Wallet UI</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/api/pay</td><td>Alipay+</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/api/inquiryPayment</td><td>Alipay+</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/api/refund</td><td>Alipay+</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/api/cancel</td><td>Alipay+</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/api/payments/process-qr</td><td>Client app</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/api/payments/scanQRPayment</td><td>Client app</td></tr>
+                            <tr><td class="mono">GET</td><td class="mono">/api/payment/status/{id}</td><td>Client app</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/api/payment/generate</td><td>Client app</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/api/authCode</td><td>Client app</td></tr>
+                            <tr><td class="mono">POST</td><td class="mono">/aps/api/v1/authorizations/applyToken</td><td>Alipay+</td></tr>
+                            <tr><td class="mono">GET</td><td class="mono">/api/portal/*</td><td>This portal</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mt-2">
+                <div class="card-head"><div><h2>Test recipes</h2><p>Copy-paste starting points.</p></div></div>
+                <div class="grid cols-2">
+                    <div>
+                        <div class="tiny muted mb-1">Issue an auth code</div>
+                        <pre class="code-block light">curl -s -X POST http://localhost:8080/api/authCode \
+  -H 'Content-Type: application/json' \
+  -d '{"customerId":"12344321","authClientId":"GoldPayDemo"}'</pre>
+                    </div>
+                    <div>
+                        <div class="tiny muted mb-1">Exchange it (as Alipay+ would)</div>
+                        <pre class="code-block light">curl -s -X POST \
+  http://localhost:8080/aps/api/v1/authorizations/applyToken \
+  -H 'Content-Type: application/json' \
+  -d '{"grantType":"AUTHORIZATION_CODE","authCode":"28177813..."}'</pre>
+                    </div>
+                    <div>
+                        <div class="tiny muted mb-1">Scan a merchant code</div>
+                        <pre class="code-block light">curl -s -X POST http://localhost:8080/api/payments/process-qr \
+  -H 'Content-Type: application/json' \
+  -d '{"codeValue":"...","customerId":"12344321"}'</pre>
+                    </div>
+                    <div>
+                        <div class="tiny muted mb-1">Confirm and debit the wallet</div>
+                        <pre class="code-block light">curl -s -X POST \
+  http://localhost:8080/api/payments/scanQRPayment \
+  -H 'Content-Type: application/json' \
+  -d '{"paymentRequestId":"pay-..."}'</pre>
+                    </div>
+                    <div>
+                        <div class="tiny muted mb-1">Pay USD 15.90 (amounts are minor units → 1590)</div>
+                        <pre class="code-block light">curl -s -X POST http://localhost:8080/api/pay \
+  -H 'Content-Type: application/json' \
+  -d '{"paymentRequestId":"pay-1", ... "payToAmount":{"value":"1590","currency":"USD"} ...}'</pre>
+                    </div>
+                </div>
+                <div class="notice warn mt-2">
+                    Alipay+ cannot call an unhosted backend, so a true end-to-end test needs a public HTTPS endpoint registered in the sandbox. Everything server-side can be exercised here first.
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<div class="toast-stack" id="toast-stack"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jsbarcode/3.11.5/JsBarcode.all.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="/js/portal.js"></script>
+</body>
+</html>

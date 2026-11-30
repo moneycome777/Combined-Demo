@@ -1,0 +1,12 @@
+{
+  "mode" : "PULL",
+  "amountOverrideEnabled" : false,
+  "amountOverrideValue" : "",
+  "amountOverrideCurrency" : "",
+  "forceResultEnabled" : false,
+  "forceResultCode" : "",
+  "forceResultMessage" : "",
+  "failNextPayments" : 0,
+  "notifyEnabled" : true,
+  "notifyDelayMs" : 3000
+}

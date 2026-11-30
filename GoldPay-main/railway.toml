@@ -1,0 +1,26 @@
+[build]
+builder = "nixpacks"
+buildCommand = "mvn clean package -DskipTests"
+
+[deploy]
+startCommand = "java -Xms128m -Xmx256m -XX:MetaspaceSize=128m -XX:MaxMetaspaceSize=256m -XX:+UseSerialGC -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=/tmp -Xlog:gc*:file=/tmp/gc.log -XX:+DisableExplicitGC -XX:+UseCompressedOops -XX:+OptimizeStringConcat -jar target/goldpay-0.0.1-SNAPSHOT.jar"
+restartPolicyType = "never"
+minInstances = 1
+maxInstances = 3
+scaleToZero = false 
+
+[phases.setup]
+nixPkgs = ["maven", "jdk17"]
+
+[phases.install]
+cmds = [
+    "mvn dependency:purge-local-repository -DactTransitively=false -DreResolve=false -U -X -e"
+]
+
+[phases.build]
+cmds = [
+    "mvn clean package -DskipTests -X -e"
+]
+
+[phases.start]
+cmds = ["java -jar target/goldpay-0.0.1-SNAPSHOT.jar"] 
