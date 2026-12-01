@@ -1,3 +1,8 @@
+/*
+2026-12-01 - CN QR handleAction and callback decode flow.
+*/
+
+
 import Foundation
 import UIKit
 import SwiftUI
@@ -6,12 +11,12 @@ import MPPAlipayPlusClientMPM
 
 /// Thin Swift facade over the bundled Alipay+ MPP client SDK (1.11.0).
 ///
-/// The backend still identifies QR codes and returns `REDIRECT` / `HANDLE_BY_SDK`.
-/// This facade only takes over the UI handoff: `launch()` opens the URL returned by
-/// the backend inside the Alipay+ container in this app, and `handleAction()` starts
+/// The backend still identifies QR codes and returns REDIRECT / HANDLE_BY_SDK.
+/// This facade only takes over the UI handoff: launch() opens the URL returned by
+/// the backend inside the Alipay+ container in this app, and handleAction() starts
 /// a client-SDK action. Nothing is opened in Safari.
 enum AlipayPlusSDK {
-    /// `MPPLaunchResult` is an empty marker and SDK errors have no typed code, so the
+    /// MPPLaunchResult is an empty marker and SDK errors have no typed code, so the
     /// facade turns the completion into outcomes the app can present honestly.
     enum Outcome {
         case completed
@@ -37,7 +42,7 @@ enum AlipayPlusSDK {
     /// Safe to call more than once; only the first call installs the configuration.
     ///
     /// C14 A/B test (2026-10-20): the working RN reference bridge sets ONLY
-    /// `mpmService` and never creates an `MPPConfiguration`. Our MPPConfiguration
+    /// mpmService and never creates an MPPConfiguration. Our MPPConfiguration
     /// (clientId / envType / siteName / preferToPresent / rootVC /
     /// createCustomizedLeftItemBlock) is the main behavioral difference, and the
     /// amount-page Confirm button produced no decode call. So configuration is
@@ -52,10 +57,10 @@ enum AlipayPlusSDK {
         // CN QR: the SDK asks this service for a 28177813… authorization code,
         // which the app obtains from the GoldPay backend.
         //
-        // `setCommonOAuthService:` is a runtime gate: it stores the object only
-        // if it answers `getAuthCode:completionHandler:`, otherwise it stores
-        // nil and the later `MPPMpmGetAuthCodeAction` fails with
-        // `PARAM_ILLEGAL: commonOAuthService is illegal` (errorCode 1001).
+        // setCommonOAuthService: is a runtime gate: it stores the object only
+        // if it answers getAuthCode:completionHandler:, otherwise it stores
+        // nil and the later MPPMpmGetAuthCodeAction fails with
+        // PARAM_ILLEGAL: commonOAuthService is illegal (errorCode 1001).
         // Log the gate result explicitly — a stale app build that predates this
         // assignment produced exactly that error while the source looked right.
         let provider = AuthCodeProvider.shared
@@ -65,7 +70,7 @@ enum AlipayPlusSDK {
 
         // The header has no nullability, so Swift sees the property as
         // non-optional even though the SDK can store nil. Read it through KVC,
-        // which returns `nil` when the setter rejected the object.
+        // which returns nil when the setter rejected the object.
         let stored = client.value(forKey: "commonOAuthService") != nil
         AppLog.sdk(
             "configure: mpmService + commonOAuthService installed; "
@@ -84,7 +89,7 @@ enum AlipayPlusSDK {
     }
 
     /// Confirms the SDK still holds the OAuth provider. Called right before
-    /// `launch()` / `handleAction()`; re-installs it if something cleared it.
+    /// launch() / handleAction(); re-installs it if something cleared it.
     private static func ensureCommonOAuthService(_ client: MPPAlipayPlusClient) {
         guard client.value(forKey: "commonOAuthService") == nil else { return }
         AppLog.error("commonOAuthService was nil before the SDK call; re-installing AuthCodeProvider")
@@ -93,7 +98,7 @@ enum AlipayPlusSDK {
         AppLog.sdk("commonOAuthService re-installed: stored=\(stored)")
     }
 
-    /// Opens the backend `redirectUrl` inside the Alipay+ in-app container.
+    /// Opens the backend redirectUrl inside the Alipay+ in-app container.
     /// The completion fires when the container is closed or fails to start.
     static func launch(
         url: String,
@@ -132,7 +137,7 @@ enum AlipayPlusSDK {
         }
     }
 
-    /// Starts an action returned as `sdkActionPayload` by the backend.
+    /// Starts an action returned as sdkActionPayload by the backend.
     static func handleAction(
         payload: String,
         title: String?,
@@ -159,7 +164,7 @@ enum AlipayPlusSDK {
         }
     }
 
-    /// The SDK reports closing the container as `USER_CANCEL: user closed h5`.
+    /// The SDK reports closing the container as USER_CANCEL: user closed h5.
     /// That is a normal end to the flow, not a failure to open the page.
     private static func classify(_ error: Error?) -> Outcome {
         guard let error else { return .completed }
@@ -176,21 +181,21 @@ enum AlipayPlusSDK {
         return trimmed
     }
 
-    /// Builds the userAgent that `MPPLaunchParams.userAgent` actually requires.
+    /// Builds the userAgent that MPPLaunchParams.userAgent actually requires.
     ///
     /// C14 root cause (verified against the live sandbox on 2026-10-22):
-    /// `MPPAlipayPlusClientMPM` composes the container's agent as
-    /// `"<userAgent> AlipayConnect  iapconnectsdk/<version> MPPAlipayPlusClient MPPContainer"`
-    /// and `IAPMinContainer` assigns it to `WKWebView.customUserAgent`. So this field is a
-    /// **prefix**, not the whole agent — it must already be a real device UA.
+    /// MPPAlipayPlusClientMPM composes the container's agent as
+    /// "<userAgent> AlipayConnect  iapconnectsdk/<version> MPPAlipayPlusClient MPPContainer"
+    /// and IAPMinContainer assigns it to WKWebView.customUserAgent. So this field is a
+    /// *prefix*, not the whole agent — it must already be a real device UA.
     ///
-    /// The backend's code identification returns only the bare marker `AlipayConnect`.
-    /// Passed through verbatim, `navigator.userAgent` ends up with no device or OS token at
-    /// all. The Alipay+ entry page forwards `navigator.userAgent` to the acquirer's
-    /// `ac.testacquirer.biz.prepare`, which derives `env.osType` from it; with no OS token the
-    /// follow-up `payments/pay` fails with `PARAM_ILLEGAL: osType is null`, no `paymentUrl`
+    /// The backend's code identification returns only the bare marker AlipayConnect.
+    /// Passed through verbatim, navigator.userAgent ends up with no device or OS token at
+    /// all. The Alipay+ entry page forwards navigator.userAgent to the acquirer's
+    /// ac.testacquirer.biz.prepare, which derives env.osType from it; with no OS token the
+    /// follow-up payments/pay fails with PARAM_ILLEGAL: osType is null, no paymentUrl
     /// comes back, and the page — which has no error handler — does nothing when Confirm is
-    /// tapped. `decode` is therefore never called.
+    /// tapped. decode is therefore never called.
     static func walletUserAgent(_ marker: String?) -> String {
         let device = UIDevice.current
         let osVersion = device.systemVersion.replacingOccurrences(of: ".", with: "_")
@@ -237,23 +242,23 @@ enum AlipayPlusSDK {
     }
 }
 
-/// Implements the entry-code `decode` step of the Alipay+ MPM flow.
+/// Implements the entry-code decode step of the Alipay+ MPM flow.
 ///
 /// After the payer confirms an amount on the Alipay+ amount-input page, the SDK
-/// calls `decode` with the code value. Per the SDK contract:
+/// calls decode with the code value. Per the SDK contract:
 ///
 /// 1. The MPP converts the code into an order by calling its own backend
-///    (`POST /api/payments/process-qr`), never Alipay+ directly.
-/// 2. `actionType = HANDLE_BY_SDK` -> put `sdkActionPayload` into
-///    `MPPDecodeServiceResult` and complete immediately; the SDK renders the action.
+///    (POST /api/payments/process-qr), never Alipay+ directly.
+/// 2. actionType = HANDLE_BY_SDK -> put sdkActionPayload into
+///    MPPDecodeServiceResult and complete immediately; the SDK renders the action.
 /// 3. Otherwise show the wallet cashier (the GoldPay confirmation page) on top of
-///    the amount page and complete the callback only after `/scanQRPayment`
+///    the amount page and complete the callback only after /scanQRPayment
 ///    finishes, so the SDK page closes at the right moment.
 @MainActor
 final class DecodePaymentFlow {
     static let shared = DecodePaymentFlow()
 
-    /// The logged-in session. DashboardView assigns this when it appears; `decode`
+    /// The logged-in session. DashboardView assigns this when it appears; decode
     /// needs the customer ID and backend URL to build the order.
     weak var session: AppSession?
 
@@ -272,8 +277,8 @@ final class DecodePaymentFlow {
     private var didFinish = false
     private var presentedHost: UIViewController?
 
-    /// Entry point called by `AlipayPlusMPMService.decode`. Must be given the SDK's
-    /// `payCompletionHandler` unchanged and may only complete it once.
+    /// Entry point called by AlipayPlusMPMService.decode. Must be given the SDK's
+    /// payCompletionHandler unchanged and may only complete it once.
     func handle(
         params: MPPDecodeServiceParams,
         payCompletionHandler: @escaping (MPPDecodeServiceResult?, Error?) -> Void
@@ -299,12 +304,17 @@ final class DecodePaymentFlow {
                 let draft = try await api.processQR(codeValue: params.codeValue, customerId: customerID)
                 AppLog.flow(
                     "decode process-qr → status=\(draft.status ?? "nil") "
+                        + "codeType=\(draft.codeType ?? "nil") "
+                        + "resultCode=\(draft.resultCode ?? "nil") "
                         + "paymentRequestId=\(draft.paymentRequestId ?? "nil") "
                         + "payload=\(draft.sdkActionPayload?.clippedToLog(80) ?? "nil")"
                 )
 
                 if draft.status == "HANDLE_BY_SDK" {
-                    AppLog.flow("decode: HANDLE_BY_SDK → returning sdkActionPayload to the SDK")
+                    AppLog.flow(
+                        "decode path → completing the SDK decode callback "
+                            + "(codeType=\(draft.codeType ?? "nil"), resultCode=\(draft.resultCode ?? "nil"))"
+                    )
                     let result = MPPDecodeServiceResult()
                     result.sdkActionPayload = draft.sdkActionPayload ?? ""
                     finish(result, nil)
@@ -405,8 +415,8 @@ final class DecodePaymentFlow {
     }
 }
 
-/// `MPPAlipayPlusClient.mpmService` is mandatory before `launch()` / `handleAction()`.
-/// `decode` is the entry-code hook: it forwards to `DecodePaymentFlow` on the main
+/// MPPAlipayPlusClient.mpmService is mandatory before launch() / handleAction().
+/// decode is the entry-code hook: it forwards to DecodePaymentFlow on the main
 /// actor so the backend order and wallet cashier can run inside the SDK flow.
 private final class AlipayPlusMPMService: NSObject, MPPAlipayPlusClientMPMProtocol {
     func decode(

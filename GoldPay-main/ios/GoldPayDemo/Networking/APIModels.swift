@@ -1,3 +1,7 @@
+/*
+2026-12-01 - CN QR handleAction and callback decode flow.
+*/
+
 import Foundation
 
 // MARK: - Shared
@@ -46,7 +50,7 @@ enum JSONValue: Codable {
     }
 }
 
-/// The `result` object returned by most GoldPay / Alipay+ endpoints.
+/// The result object returned by most GoldPay / Alipay+ endpoints.
 struct APIResult: Codable, Equatable {
     var resultCode: String?
     var resultStatus: String?
@@ -148,6 +152,12 @@ struct PaymentResponse: Decodable {
     let userAgent: String?
     let sdkActionPayload: String?
 
+    /// Alipay+ code family (ORDER_CODE, STORE_CODE, …) when an SDK action is returned.
+    let codeType: String?
+    /// Alipay+ result envelope when HANDLE_BY_SDK carries a rejected payment.
+    let resultCode: String?
+    let resultMessage: String?
+
     // Push mode: userInitiatedPay decoded the code, GoldPay hosts the amount page.
     let mode: String?
     let pushPaymentId: String?
@@ -175,7 +185,7 @@ struct PaymentResponse: Decodable {
     var pushCurrency: String { paymentCurrency ?? payToCurrency ?? orderCurrency ?? "" }
     var pushAmountEditable: Bool { amountEditable ?? (paymentAmountValue == nil) }
 
-    /// `MPPLaunchParams.acDecodeConfig` is a string, while the backend exposes the
+    /// MPPLaunchParams.acDecodeConfig is a string, while the backend exposes the
     /// decoded Alipay+ object as JSON. Re-encode it before handing it to the SDK.
     var acDecodeConfigJSON: String? {
         guard let acDecodeConfig,
@@ -232,7 +242,7 @@ struct PushPaymentStatus: Decodable {
 // MARK: - CN QR auth code flow
 
 /// Step 4 of the CN QR flow: the app asks its own backend for a short-lived
-/// authorization code (`28177813…`) to hand back to the Alipay+ client SDK.
+/// authorization code (28177813…) to hand back to the Alipay+ client SDK.
 struct AuthCodeRequest: Encodable {
     let customerId: String
     let authClientId: String?

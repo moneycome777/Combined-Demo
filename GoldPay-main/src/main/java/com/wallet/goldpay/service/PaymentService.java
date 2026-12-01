@@ -1,3 +1,7 @@
+/*
+2026-12-01 - CN QR handleAction and callback decode flow.
+*/
+
 package com.wallet.goldpay.service;
 
 import java.math.BigDecimal;
@@ -1042,17 +1046,28 @@ public class PaymentService {
                         if (userInitiatedPayResponse.getBody() == null) {
                             throw new PaymentProcessingException("PROCESS_FAIL", "No response received from userInitiatedPay API");
                         }
-                        if (userInitiatedPayResponse.getBody().getResult() != null
-                                && !"S".equals(userInitiatedPayResponse.getBody().getResult().getResultStatus())) {
+                        QRCodeResponse payBody = userInitiatedPayResponse.getBody();
+                        if (payBody.getResult() != null
+                                && !"S".equals(payBody.getResult().getResultStatus())) {
+                            // Alipay+ rejects some payments (for example the payer's daily
+                            // limit) but still asks the wallet to render the outcome in the
+                            // SDK container. Return that payload so the client can complete
+                            // its SDK handoff instead of showing a generic error.
+                            PaymentResponse sdkAction = sdkActionOnFailure(payBody);
+                            if (sdkAction != null) {
+                                logger.info("userInitiatedPay {} → returning sdkActionPayload to the client (codeType={})",
+                                        payBody.getResult().getResultCode(), payBody.getCodeType());
+                                return sdkAction;
+                            }
                             throw new PaymentProcessingException(
-                                    userInitiatedPayResponse.getBody().getResult().getResultCode() == null
+                                    payBody.getResult().getResultCode() == null
                                             ? "PROCESS_FAIL"
-                                            : userInitiatedPayResponse.getBody().getResult().getResultCode(),
+                                            : payBody.getResult().getResultCode(),
                                     "userInitiatedPay failed: "
-                                            + userInitiatedPayResponse.getBody().getResult().getResultMessage());
+                                            + payBody.getResult().getResultMessage());
                         }
 
-                        transaction.setPaymentRequestId(userInitiatedPayResponse.getBody().getPaymentRequestId());
+                        transaction.setPaymentRequestId(payBody.getPaymentRequestId());
 
                         // Set initial transaction date
                         transaction.setInitialTransactionDate(DateTimeFormatter.ofPattern("yyyy-MM-dd'T'HH:mm:ssXXX").withZone(ZoneOffset.of("+08:00")).format(Instant.now()));
@@ -1270,10 +1285,11 @@ public class PaymentService {
                             // Return response to FE, to render the payment confirmation page.
                             response.setStatus("HANDLE_BY_PSP");
                             response.setMessage("Confirm the payment on GoldPay");
+                            response.setCodeType(payBody.getCodeType());
                             return response;
                         }
                         if ("HANDLE_BY_SDK".equals(actionType)) {
-                            // Return info to FE; FE must call handleAction in the client SDK.
+                            // Return info to FE; FE must hand the payload back to the SDK.
                             response.setStatus("HANDLE_BY_SDK");
                             response.setMessage("Please handle payment using SDK");
 
@@ -1341,6 +1357,38 @@ public class PaymentService {
             throw new PaymentProcessingException("PROCESS_FAIL",
                     "Unexpected error processing QR code: " + e.getMessage(), e);
         }
+    }
+
+     /**
+     * Builds the client response for a failed userInitiatedPay that still carries a
+     * HANDLE_BY_SDK action. No transaction row is written: the payment did not start.
+     */
+    private PaymentResponse sdkActionOnFailure(QRCodeResponse payBody) {
+        ActionForm form = payBody.getActionForm();
+        if (form == null
+                || !"HANDLE_BY_SDK".equals(form.getActionType())
+                || form.getSdkActionPayload() == null) {
+            return null;
+        }
+        String payload;
+        try {
+            payload = form.getSdkActionPayload() instanceof String
+                    ? (String) form.getSdkActionPayload()
+                    : objectMapper.writeValueAsString(form.getSdkActionPayload());
+        } catch (Exception e) {
+            logger.error("Could not serialize sdkActionPayload from a failed userInitiatedPay", e);
+            return null;
+        }
+
+        PaymentResponse response = new PaymentResponse();
+        response.setStatus("HANDLE_BY_SDK");
+        response.setMessage(payBody.getResult().getResultMessage());
+        response.setResultStatus(payBody.getResult().getResultStatus());
+        response.setResultCode(payBody.getResult().getResultCode());
+        response.setResultMessage(payBody.getResult().getResultMessage());
+        response.setCodeType(payBody.getCodeType());
+        response.setSdkActionPayload(payload);
+        return response;
     }
 
 

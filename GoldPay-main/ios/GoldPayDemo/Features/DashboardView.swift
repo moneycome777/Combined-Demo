@@ -1,3 +1,7 @@
+/*
+2026-12-01 - CN QR handleAction and callback decode flow.
+*/
+
 import SwiftUI
 
 struct DashboardView: View {
@@ -386,7 +390,7 @@ struct DashboardView: View {
     ///
     ///     xcrun simctl launch booted com.goldpay.demo -openCode "<code>"
     ///
-    /// Combine with `-demoLogin` on a fresh install, or rely on the saved
+    /// Combine with -demoLogin on a fresh install, or rely on the saved
     /// Keychain session on later launches.
     private func replayLaunchCodeIfRequested() {
         guard !didRunLaunchCode else { return }
@@ -443,6 +447,8 @@ struct DashboardView: View {
             let draft = try await api.processQR(codeValue: trimmed, customerId: session.customerId)
             AppLog.flow(
                 "process-qr → status=\(draft.status ?? "nil") "
+                    + "codeType=\(draft.codeType ?? "nil") "
+                    + "resultCode=\(draft.resultCode ?? "nil") "
                     + "paymentRequestId=\(draft.paymentRequestId ?? "nil") "
                     + "payload=\(draft.sdkActionPayload?.clippedToLog(80) ?? "nil")"
             )
@@ -478,7 +484,7 @@ struct DashboardView: View {
         }
     }
 
-    /// The backend's `redirectUrl` is opened by the Alipay+ SDK inside this app.
+    /// The backend's redirectUrl is opened by the Alipay+ SDK inside this app.
     /// It is never handed to Safari or another external browser.
     @MainActor
     private func openRedirectInsideApp(_ draft: PaymentResponse) throws {
@@ -535,7 +541,7 @@ struct DashboardView: View {
         }
     }
 
-    /// `HANDLE_BY_SDK` actions are started with the same SDK, using the payload
+    /// HANDLE_BY_SDK actions are started with the same SDK, using the payload
     /// returned by the backend instead of a URL.
     @MainActor
     private func openSDKActionInsideApp(_ draft: PaymentResponse) throws {
@@ -545,7 +551,11 @@ struct DashboardView: View {
         }
 
         AppLog.section("SDK  run sdkActionPayload")
-        AppLog.sdk("handleAction() payload=\(payload.clippedToLog()) title=\(draft.merchantName ?? "Alipay+")")
+        AppLog.sdk(
+            "scan path → handleAction() codeType=\(draft.codeType ?? "nil") "
+                + "resultCode=\(draft.resultCode ?? "nil") "
+                + "payload=\(payload.clippedToLog()) title=\(draft.merchantName ?? "Alipay+")"
+        )
         specialPayment = nil
         AlipayPlusSDK.handleAction(
             payload: payload,

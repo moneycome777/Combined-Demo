@@ -1,3 +1,7 @@
+/*
+2026-12-01 - CN QR handleAction and callback decode flow.
+*/
+
 package com.wallet.goldpay.model;
 
 import lombok.Data;
@@ -18,6 +22,12 @@ public class PaymentResponse {
     private String redirectUrl;
     private String userAgent;
     private String sdkActionPayload;
+    /** Alipay+ code family (ORDER_CODE, STORE_CODE, ...) for the scanned/handled code. */
+    private String codeType;
+    /** Alipay+ result envelope, set when HANDLE_BY_SDK carries an error (for example a daily limit). */
+    private String resultStatus;
+    private String resultCode;
+    private String resultMessage;
 
     // ---- push mode -------------------------------------------------------
     /** PULL or PUSH, so the app can label the screen it is about to show. */
@@ -68,4 +78,4 @@ public class PaymentResponse {
         this.redirectUrl = redirectUrl;
         this.userAgent = userAgent;
     }
-} 
+}

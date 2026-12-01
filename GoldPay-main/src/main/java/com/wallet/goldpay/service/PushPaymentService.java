@@ -1,3 +1,7 @@
+/*
+2026-12-01 - CN QR handleAction and callback decode flow.
+*/
+
 package com.wallet.goldpay.service;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
@@ -135,6 +139,11 @@ public class PushPaymentService {
         }
 
         QRCodeResponse order = callUserInitiatedPay(request);
+        if (isSdkActionOnFailure(order)) {
+            logger.info("push prepare: userInitiatedPay {} → HANDLE_BY_SDK (codeType={}); no payment row created",
+                order.getResult().getResultCode(), order.getCodeType());
+            return sdkActionOnFailure(order);
+        }
         TransactionInfo transaction = buildTransaction(order, request.getCustomerId());
         // A fixed-amount code may only carry orderAmount; the payer still pays it.
         if (isBlank(transaction.getPayToAmount()) && !isBlank(transaction.getOrderAmount())) {
@@ -190,6 +199,9 @@ public class PushPaymentService {
             if ("S".equals(body.getResult().getResultStatus())) {
                 return body;
             }
+            if(isSdkActionOnFailure(body)) {
+                return body;
+            }
             boolean retryable = "U".equals(body.getResult().getResultStatus());
             logger.warn("userInitiatedPay attempt {}/3: {} {}",
                     attempt, body.getResult().getResultCode(), body.getResult().getResultMessage());
@@ -215,6 +227,43 @@ public class PushPaymentService {
         }
         throw new PaymentProcessingException(code == null ? "PROCESS_FAIL" : code,
                 "userInitiatedPay failed: " + message);
+    }
+
+     /**
+     * Alipay+ can fail the payment (resultStatus F) and still return a
+     * HANDLE_BY_SDK action that the wallet must render, for example the payer's
+     * daily-limit page. That is not a backend error: hand the payload to the app.
+     */
+    private static boolean isSdkActionOnFailure(QRCodeResponse body) {
+        if (body == null || body.getResult() == null) {
+            return false;
+        }
+        QRCodeResponse.ActionForm form = body.getActionForm();
+        return "F".equals(body.getResult().getResultStatus())
+                && form != null
+                && "HANDLE_BY_SDK".equals(form.getActionType())
+                && form.getSdkActionPayload() != null;
+    }
+
+    private PaymentResponse sdkActionOnFailure(QRCodeResponse body) {
+        String payload;
+        try {
+            Object raw = body.getActionForm().getSdkActionPayload();
+            payload = raw instanceof String ? (String) raw : objectMapper.writeValueAsString(raw);
+        } catch (Exception e) {
+            throw new PaymentProcessingException("PROCESS_FAIL",
+                    "Could not serialize the sdkActionPayload of a failed userInitiatedPay: " + e.getMessage(), e);
+        }
+
+        PaymentResponse response = new PaymentResponse();
+        response.setStatus("HANDLE_BY_SDK");
+        response.setMessage(body.getResult().getResultMessage());
+        response.setResultStatus(body.getResult().getResultStatus());
+        response.setResultCode(body.getResult().getResultCode());
+        response.setResultMessage(body.getResult().getResultMessage());
+        response.setCodeType(body.getCodeType());
+        response.setSdkActionPayload(payload);
+        return response;
     }
 
     private TransactionInfo buildTransaction(QRCodeResponse body, String customerId) {
