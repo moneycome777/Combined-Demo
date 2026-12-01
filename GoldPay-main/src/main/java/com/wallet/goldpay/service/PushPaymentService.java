@@ -118,8 +118,17 @@ public class PushPaymentService {
             throw new PaymentProcessingException("QR code service is not initialized");
         }
 
+        // CN order codes reach the wallet with a CN_ORDER_ prefix that Alipay+
+        // does not accept on identifyCode/userInitiatedPay.
+        String codeValue = request.getCodeValue();
+        if (codeValue != null && codeValue.startsWith("CN_ORDER_")) {
+            codeValue = codeValue.substring("CN_ORDER_".length());
+            request.setCodeValue(codeValue);
+            logger.info("push prepare: CN_ORDER_ prefix detected and removed → {}", codeValue);
+        }
+
         CodeIdentificationRequest codeRequest = new CodeIdentificationRequest();
-        codeRequest.setCodeValue(request.getCodeValue());
+        codeRequest.setCodeValue(codeValue);
         CodeIdentificationResult identified = service.identifyCode(codeRequest);
         if (identified == null || identified.getResult() == null) {
             throw new PaymentProcessingException("CODE_IDENTIFY_FAILED",

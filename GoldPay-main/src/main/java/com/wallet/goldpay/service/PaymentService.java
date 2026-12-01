@@ -976,8 +976,8 @@ public class PaymentService {
             // Process codeValue: check and remove CN_ORDER_ prefix if present
             String codeValue = userInitiatedPayRequest.getCodeValue();
             if (codeValue != null && codeValue.startsWith("CN_ORDER_")) {
-                // codeValue = codeValue.substring("CN_ORDER_".length());
-                logger.info("CN_ORDER_ prefix detected and removed");
+                codeValue = codeValue.substring("CN_ORDER_".length());
+                logger.info("CN_ORDER_ prefix detected and removed: {} → {}", userInitiatedPayRequest.getCodeValue(), codeValue);
             }
             codeRequest.setCodeValue(codeValue);
 
